@@ -7,6 +7,6 @@ Giúp sửa lỗi và các từ viết tắt phổ biến cho bộ gõ Telex ti�
 ![Demo](./Demo/demo.gif)
 
 ## HƯỚNG DẪN SỬ DỤNG:
-**B1: Tải file macro về**
-**B2: Mở cài đặt của bộ gõ (Unikey, EVkey...) rồi vào Gõ tắt**
-**B3: Chọn tải từ file (nhập từ file) rồi chọn file macro vừa tải về rồi lưu lại**
+**B1:** Tải file macro về<br>
+**B2:** Mở cài đặt của bộ gõ (Unikey, EVkey...) rồi vào Gõ tắt<br>
+**B3:** Chọn tải từ file (nhập từ file) rồi chọn file macro vừa tải về rồi lưu lại
