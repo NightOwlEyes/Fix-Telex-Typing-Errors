@@ -3,4 +3,4 @@ Giúp sửa lỗi và các từ viết tắt phổ biến cho bộ gõ Telex ti�
 
 ## Demo
 
-![Demo](./demo/demo.gif)
+![Demo](./Demo/demo.gif)
