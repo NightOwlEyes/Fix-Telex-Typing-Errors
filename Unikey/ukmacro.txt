@@ -2,13 +2,11 @@
 acc:account
 ad:admin
 anm:an ninh mạng
-atoàn:an toàn
 atgt:an toàn giao thông
 atlđ:an toàn lao động
 attt:an toàn thông tin
 attp:an toàn thực phẩm
 atvslđ:an toàn vệ sinh lao động
-a:anh
 anhh:anh
 ace:anh chị em
 ae:anh em
@@ -769,9 +767,8 @@ bạmm:bạm
 abnj:bạn
 bajn:bạn
 banj:bạn
-bn:bạn
+bn:bao nhiêu
 bạnn:bạn
-pn:bạn
 banjbef:bạn bè
 btrai:bạn trai
 bajng:bạng
@@ -1773,6 +1770,8 @@ bơri:bởi
 bỏwi:bởi
 bởii:bởi
 bowirvif:bởi vì
+bởivif:bởi vì
+bơirvif:bởi vì
 bowx:bỡ
 bơx:bỡ
 bonwx:bỡn
@@ -1954,7 +1953,6 @@ bưjt:bựt
 bưtj:bựt
 bựtt:bựt
 cđ:cao đẳng
-keke:ce ce
 cka:cha
 chitieets:chi tiết
 hcia:chia
@@ -3837,7 +3835,6 @@ chirnh:chỉnh
 chỉhn:chỉnh
 chỉnhh:chỉnh
 hcinhr:chỉnh
-c:chị
 chij:chị
 chji:chị
 cj:chị
@@ -7275,7 +7272,6 @@ duwtj:dựt
 dưjt:dựt
 dưtj:dựt
 dựtt:dựt
-e:em
 emm:em
 eya:em yêu anh
 face:facebook
